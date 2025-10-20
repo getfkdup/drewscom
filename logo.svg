@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 120" width="560" height="120" role="img" aria-labelledby="title desc">
+<title id="title">Drewscom Logo</title>
+<desc id="desc">Neon RGB wordmark with shield-circuit icon.</desc>
+<defs>
+  <linearGradient id="rgb" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#00f5ff"/>
+    <stop offset="50%" stop-color="#ff4ddb"/>
+    <stop offset="100%" stop-color="#7cfb4b"/>
+  </linearGradient>
+  <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3.5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<g transform="translate(16,16)">
+  <g filter="url(#glow)">
+    <path d="M20 30 L48 10 L76 30 L76 70 L20 70 Z" fill="none" stroke="url(#rgb)" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M48 34 l8 -8 -3 10 h10 l-16 22 3 -12 h-10 z" fill="#00ffd0">
+      <animate attributeName="fill" values="#00ffd0;#ff4ddb;#7cfb4b;#00ffd0" dur="6s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="48" cy="52" r="1.6" fill="#00f5ff"/>
+    <path d="M48 52 h16" stroke="#ff4ddb" stroke-width="2" stroke-linecap="round">
+      <animate attributeName="stroke" values="#ff4ddb;#7cfb4b;#00f5ff;#ff4ddb" dur="6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</g>
+<g transform="translate(104,18)" filter="url(#glow)">
+  <text x="0" y="48" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="52" font-weight="800" fill="url(#rgb)">DREWSCOM</text>
+  <text x="2" y="86" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="20" font-weight="600" fill="#cbe8ff">Security • Cameras • LED • Automation</text>
+</g>
+</svg>

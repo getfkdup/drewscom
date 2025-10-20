@@ -1,0 +1,31 @@
+/* Neon Tech theme for Drewscom */
+:root{--bg:#05070c;--panel:#0b0f1a;--text:#eaf4ff;--muted:#9fb4cf;--line:rgba(255,255,255,.08);--neon1:#00f5ff;--neon2:#ff4ddb;--neon3:#7cfb4b;--shadow:0 16px 36px rgba(0,0,0,.55)}
+*{box-sizing:border-box} html,body{margin:0;padding:0}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--text);background:#05070c}
+.container{width:min(1120px,92%);margin:0 auto}
+a{color:var(--neon1);text-decoration:none} a:hover{text-decoration:underline}
+header.site{position:sticky;top:0;z-index:10;background:rgba(5,7,12,.7);backdrop-filter:saturate(140%) blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px}.brand img{height:44px}.brand .name{font-weight:800;letter-spacing:.6px}
+.nav a{color:var(--text);margin-left:18px}
+.cta-btn{background:linear-gradient(90deg,var(--neon1),var(--neon2),var(--neon3));background-size:200% 100%;color:#021018;padding:10px 16px;border-radius:12px;font-weight:800;border:none;cursor:pointer;box-shadow:0 8px 28px rgba(0,245,255,.24);transition:transform .15s ease,background-position .8s ease}
+.cta-btn:hover{transform:translateY(-1px);background-position:100% 0}
+.hero{background:url('hero.jpg') center/cover no-repeat;min-height:74vh;display:flex;align-items:center;position:relative}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,12,.25),rgba(5,7,12,.8))}
+.hero .wrap{position:relative;z-index:1;padding:72px 0}
+.kicker{color:var(--neon1);text-shadow:0 0 14px rgba(0,245,255,.5);letter-spacing:.8px;font-weight:800;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(36px,5.4vw,64px);margin:8px 0 10px}
+.lead{font-size:clamp(16px,2.2vw,20px);color:var(--muted);max-width:60ch}
+.badges{display:flex;gap:10px;margin:18px 0 28px;flex-wrap:wrap}.badge{background:rgba(0,245,255,.08);padding:8px 12px;border-radius:999px;border:1px solid rgba(0,245,255,.22);color:#c8fbff}
+.section{padding:64px 0}.grid{display:grid;gap:22px}.services .grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:linear-gradient(180deg,#0b0f1a,#090d16);border:1px solid var(--line);padding:22px;border-radius:16px;box-shadow:var(--shadow)}
+.card h3{margin:6px 0 6px}.card .icon{font-size:26px}
+.pricing .tiers{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}.price{font-size:34px;font-weight:900;background:linear-gradient(90deg,var(--neon1),var(--neon2),var(--neon3));-webkit-background-clip:text;background-clip:text;color:transparent}
+ul.clean{margin:0;padding-left:18px} ul.clean li{margin:6px 0}
+.split{display:grid;grid-template-columns:1.3fr .9fr;gap:24px;align-items:start}@media (max-width:860px){.split{grid-template-columns:1fr}}
+.table{width:100%;border-collapse:collapse;font-size:14px}.table th,.table td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left}.table th{color:#cde2ff;font-weight:700}
+.form{display:grid;gap:14px}.input,textarea{width:100%;padding:12px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:rgba(5,8,14,.65);color:var(--text)}
+.note{font-size:12px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:14px}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+small{color:#9cb6d8}
